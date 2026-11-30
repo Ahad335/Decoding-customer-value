@@ -1,5 +1,4 @@
 -- PROJECT:  Decoding Customer Value — A SQL-Driven Retention Strategy
--- BY: Sanchita Gupta, Harsh Gupta
 
 -- Load engineered customer dataset (customer_features_enriched.csv) into this table.
 
