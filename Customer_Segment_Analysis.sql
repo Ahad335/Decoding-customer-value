@@ -126,7 +126,7 @@ ORDER BY FIELD(value_tier, 'Low', 'Mid', 'High', 'Premium');
 
 
 -- Q2b: Payment preferences by tier
---      Tests hypothesis: Premium customers use credit/digital wallets more
+
 SELECT
     value_tier,
     payment_method,
